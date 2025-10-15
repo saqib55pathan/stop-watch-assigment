@@ -1,2 +1,2 @@
 # stop-watch-assigment
-this is saqib and ahmer frist reposetry
+this is saqib and ahmer frist repositry
